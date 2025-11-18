@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <title>Степанов О.О., ІО-35 — Лабораторна №6, варіант 101</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <h1>Лабораторна робота №6</h1>
+    <h2>Отримання даних з randomuser.me (варіант 101 → поля 1–5)</h2>
+
+    <section class="controls">
+      <button id="loadUserBtn">Завантажити користувача</button>
+    </section>
+
+    <section id="userSection">
+      <p id="hint">Натисніть кнопку, щоб отримати випадкового користувача.</p>
+
+      <div id="userCard" class="user-card hidden">
+        <img id="userAvatar" class="user-avatar" alt="Аватар користувача" />
+
+        <div class="user-info">
+          <p><strong>Ім'я:</strong> <span id="userName"></span></p>
+          <p><strong>Мобільний (cell):</strong> <span id="userCell"></span></p>
+          <p><strong>Місто:</strong> <span id="userCity"></span></p>
+          <p><strong>Країна:</strong> <span id="userCountry"></span></p>
+        </div>
+      </div>
+
+      <p id="error" class="error-message"></p>
+    </section>
+  </body>
+</html>
